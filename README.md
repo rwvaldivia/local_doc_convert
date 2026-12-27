@@ -6,6 +6,11 @@
 
 Local Doc Convert is a small, self-hosted web app that converts documents, ebooks and spreadsheets. Drop in a file, pick a format and download the result. Files are processed on the machine that runs the app and deleted as soon as the conversion ends.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-en-dark.png">
+  <img src="docs/screenshot-en.png" alt="Local Doc Convert page with a Word document ready to be converted to PDF">
+</picture>
+
 - **Keeps your formatting.** Headings, tables, images and emphasis carry over between documents and ebooks.
 - **Reads text from anywhere.** Detects UTF-8 and legacy encodings such as Windows-1252, Shift JIS, GB18030, Big5 and Windows-1251, and supports right-to-left scripts.
 - **Speaks your language.** The interface follows the browser's language: English, Portuguese or Spanish.
@@ -24,7 +29,7 @@ With Local Doc Convert, the conversion happens on your own computer:
 - **Useful for a whole team.** One computer can serve a home, school or office network, so nobody needs to resort to random websites. See [Configuration](#configuration).
 - **Open to inspection.** The code is open source: you can check what it does with your files and adapt it to your needs.
 
-Two details worth knowing: the page loads its fonts from Google Fonts when you are online, which does not involve your files, and an HTML file that links to images on the web may cause them to be downloaded during conversion.
+One detail worth knowing: an HTML file that links to images on the web may cause them to be downloaded during conversion.
 
 ## How it works
 
@@ -167,7 +172,6 @@ Have at least 2 GB of memory available, more if several people convert large fil
 - Files can be up to 100 MB, and each conversion step up to 2 minutes.
 - Scanned PDFs need OCR first, since they contain images rather than text.
 - PDF is a page description, not an editable document: converting **from** PDF keeps the text, but not images or layout.
-- The page loads its fonts from Google Fonts; your files are never sent there. Offline, it uses the system fonts.
 - Ebooks protected by DRM and files with a password cannot be converted.
 - Converting XLSX to CSV exports only the first sheet.
 - Documents that use fonts missing from the server are rendered with similar ones.
@@ -181,4 +185,4 @@ To add a language, copy `locales/en.json` to `locales/<code>.json` and translate
 
 ## License
 
-Local Doc Convert is released under the [MIT License](LICENSE). LibreOffice, Calibre and Poppler are separate programs with their own licenses.
+Local Doc Convert is released under the [MIT License](LICENSE). LibreOffice, Calibre and Poppler are separate programs with their own licenses. The bundled DM Sans and Manrope fonts are under the [SIL Open Font License](static/fonts).

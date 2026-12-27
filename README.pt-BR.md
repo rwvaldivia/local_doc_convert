@@ -6,6 +6,11 @@
 
 O Local Doc Convert é um pequeno aplicativo web, hospedado por você, que converte documentos, ebooks e planilhas. Solte um arquivo, escolha o formato e baixe o resultado. Os arquivos são processados na máquina em que o aplicativo está rodando e apagados assim que a conversão termina.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-pt-BR-dark.png">
+  <img src="docs/screenshot-pt-BR.png" alt="Página do Local Doc Convert com um documento do Word pronto para ser convertido em PDF">
+</picture>
+
 - **Preserva a formatação.** Títulos, tabelas, imagens e destaques são mantidos entre documentos e ebooks.
 - **Lê textos de qualquer lugar.** Detecta UTF-8 e codificações antigas, como Windows-1252, Shift JIS, GB18030, Big5 e Windows-1251, e aceita escritas da direita para a esquerda.
 - **Fala a sua língua.** A interface acompanha o idioma do navegador: inglês, português ou espanhol.
@@ -24,7 +29,7 @@ Com o Local Doc Convert, a conversão acontece no seu próprio computador:
 - **Útil para toda a equipe.** Um único computador pode atender a rede de casa, da escola ou do escritório, e ninguém precisa recorrer a sites desconhecidos. Veja [Configuração](#configuração).
 - **Aberto à inspeção.** O código é aberto: você pode conferir o que ele faz com seus arquivos e adaptá-lo às suas necessidades.
 
-Dois detalhes que vale conhecer: com internet, a página carrega as fontes do Google Fonts, o que não envolve seus arquivos; e um arquivo HTML com imagens hospedadas na web pode fazer com que elas sejam baixadas durante a conversão.
+Um detalhe que vale conhecer: um arquivo HTML com imagens hospedadas na web pode fazer com que elas sejam baixadas durante a conversão.
 
 ## Como funciona
 
@@ -167,7 +172,6 @@ Tenha pelo menos 2 GB de memória disponíveis, ou mais se várias pessoas forem
 - Os arquivos podem ter até 100 MB, e cada etapa da conversão, até 2 minutos.
 - PDFs digitalizados precisam passar por OCR antes, pois contêm imagens em vez de texto.
 - O PDF descreve páginas, não é um documento editável: ao converter **a partir de** PDF, o texto é mantido, mas não as imagens nem o layout.
-- A página carrega as fontes do Google Fonts; seus arquivos nunca são enviados para lá. Sem internet, ela usa as fontes do sistema.
 - Ebooks protegidos por DRM e arquivos com senha não podem ser convertidos.
 - A conversão de XLSX para CSV exporta apenas a primeira planilha.
 - Documentos com fontes que não existem no servidor são exibidos com fontes parecidas.
@@ -181,4 +185,4 @@ Para adicionar um idioma, copie `locales/en.json` para `locales/<código>.json` 
 
 ## Licença
 
-O Local Doc Convert é distribuído sob a [Licença MIT](LICENSE). LibreOffice, Calibre e Poppler são programas separados, com licenças próprias.
+O Local Doc Convert é distribuído sob a [Licença MIT](LICENSE). LibreOffice, Calibre e Poppler são programas separados, com licenças próprias. As fontes DM Sans e Manrope, incluídas no projeto, usam a [SIL Open Font License](static/fonts).
